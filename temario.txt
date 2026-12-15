@@ -1,0 +1,119 @@
+Football Tactical Academy — Temario maestro congelado v1.0
+48 semanas | 480 horas | 10 horas semanales | 16 módulos | 64 unidades
+Cada módulo: 3 semanas, 30 horas. Programa autodidacta no acreditado.
+# Nivel I. Fundamentos y comprensión del juego
+## Fundamentos tácticos del fútbol
+Técnica, táctica, estrategia y modelo de juego.
+Los cuatro momentos del juego y las ABP.
+Carriles, zonas, espacios y distancias.
+Principios individuales, grupales y colectivos; reglamento.
+Objetivo: dominar el lenguaje de un director técnico.
+Proyecto: identificar y clasificar 30 situaciones tácticas de un partido.
+## Historia y evolución táctica
+Origen del fútbol moderno, 2-3-5 y sistema WM.
+Catenaccio y evolución defensiva.
+Fútbol total, escuela neerlandesa y revolución de Sacchi.
+Juego posicional, presión moderna y evolución contemporánea.
+Objetivo: comprender por qué evolucionaron los sistemas tácticos.
+Proyecto: elaborar una línea del tiempo interactiva y comparar tres equipos de distintas épocas.
+## Posiciones, funciones y roles
+Porteros, centrales y laterales.
+Pivotes, interiores y mediapuntas.
+Extremos, delanteros y falsos nueves.
+Roles modernos, perfiles y complementariedad.
+Objetivo: distinguir entre la posición nominal de un jugador y su función táctica.
+Proyecto: construir un once titular y justificar el perfil y las responsabilidades de cada futbolista.
+## Sistemas de juego
+Sistemas 4-4-2, 4-3-3 y 4-2-3-1.
+Sistemas 3-4-3, 3-5-2 y 5-3-2.
+Sistemas asimétricos y estructuras dinámicas.
+Ventajas, desventajas y enfrentamientos entre sistemas.
+Objetivo: elegir un sistema según los jugadores disponibles y las características del rival.
+Proyecto: resolver cinco enfrentamientos tácticos entre diferentes formaciones.
+# Nivel II. Táctica colectiva y estrategia
+## Fase ofensiva: salida de balón
+Inicio de juego y participación del portero.
+Salida de dos, tres y cuatro jugadores.
+Superación de la primera línea de presión.
+Salida directa, combinativa y estructuras 3-2 y 2-3.
+Objetivo: diseñar diferentes mecanismos de salida según la presión rival.
+Proyecto: crear tres salidas de balón contra distintos sistemas de presión.
+## Fase ofensiva: progresión y finalización
+Amplitud, profundidad y ocupación racional del espacio.
+Superioridad numérica, posicional, cualitativa y dinámica.
+Tercer hombre, fijaciones, desmarques y cambios de orientación.
+Ataque de intervalos, centros, pases atrás y finalización.
+Objetivo: comprender cómo desorganizar una defensa rival.
+Proyecto: diseñar cinco mecanismos ofensivos para superar un bloque bajo.
+## Fase defensiva
+Marcaje, coberturas, permutas y basculaciones.
+Bloque alto, medio y bajo.
+Presión alta, desencadenantes y trampas de presión.
+Compactación, protección interior y defensa del área.
+Objetivo: organizar estructuras defensivas que reduzcan las opciones del rival.
+Proyecto: diseñar un plan defensivo para enfrentar a un equipo dominante en posesión.
+## Transiciones ofensivas y defensivas
+Transición defensa-ataque y contraataque.
+Transición ataque-defensa.
+Presión tras pérdida y repliegue.
+Vigilancias defensivas y estructuras preventivas (rest defence).
+Objetivo: decidir cuándo acelerar, conservar, presionar o reorganizar al equipo.
+Proyecto: resolver diez escenarios de recuperación y pérdida de balón.
+# Nivel III. Especialización y análisis táctico
+## Acciones a balón parado ofensivas
+Córners ofensivos y zonas de remate.
+Tiros libres directos e indirectos.
+Saques de banda, centro y penaltis.
+Arrastres, bloqueos legales, engaños y segundas jugadas.
+Objetivo: crear jugadas ensayadas adaptadas a las características del rival y de tus jugadores.
+Proyecto: construir tu propio catálogo de 15 jugadas ofensivas.
+## Acciones a balón parado defensivas
+Marcaje zonal, individual y mixto.
+Organización defensiva en córners.
+Defensa de faltas laterales y frontales.
+Segundas jugadas, contraataques y análisis de vulnerabilidades.
+Objetivo: reducir el peligro de las jugadas ensayadas del rival.
+Proyecto: desarrollar un manual defensivo de ABP con diez variantes.
+## Videoanálisis y observación del juego
+Metodología de observación y registro de acciones.
+Análisis individual, por líneas y colectivo.
+Detección de patrones, errores y comportamientos repetidos.
+Elaboración de clips, diagramas e informes técnicos.
+Objetivo: observar partidos de manera sistemática, evitando conclusiones basadas únicamente en impresiones.
+Proyecto: elaborar un videoanálisis de un partido completo.
+## Análisis del rival y datos avanzados
+Scouting colectivo y perfiles individuales.
+xG, xA, xT, PPDA y limitaciones de las métricas.
+Mapas de calor, redes de pases y zonas de peligro.
+Identificación de fortalezas, debilidades y preparación del rival.
+Objetivo: combinar información estadística y observación táctica para tomar decisiones.
+Proyecto: elaborar un informe de scouting y un plan de partido contra un equipo real.
+# Nivel IV. Dirección técnica y modelo de juego
+## Filosofías y modelos de juego
+Juego posicional y juego relacional.
+Fútbol directo, fútbol de transición y contrapresión.
+Modelos adaptativos y planteamientos pragmáticos.
+Principios, subprincipios e identidad futbolística.
+Objetivo: construir una filosofía propia sin depender de un único sistema.
+Proyecto: comparar seis entrenadores y redactar los principios de tu modelo de juego.
+## Metodología y planificación del entrenamiento
+Diseño de tareas, rondos y juegos de posición.
+Juegos reducidos y situaciones contextualizadas.
+Periodización táctica, microciclos y planificación semanal.
+Carga física, recuperación, prevención y evaluación.
+Objetivo: transformar los conceptos tácticos en ejercicios entrenables.
+Proyecto: diseñar una semana completa de entrenamientos para preparar un partido.
+## Psicología deportiva y liderazgo
+Motivación, confianza y cohesión grupal.
+Liderazgo, comunicación y retroalimentación.
+Gestión de conflictos, suplencias y egos.
+Presión competitiva, resiliencia y gestión emocional.
+Objetivo: comprender cómo influye el comportamiento humano en el rendimiento colectivo.
+Proyecto: resolver doce situaciones de gestión de vestuario mediante casos interactivos.
+## Dirección de partidos y proyecto final
+Preparación previa y planteamiento inicial.
+Lectura del partido, sustituciones y ajustes tácticos.
+Gestión del marcador y situaciones de inferioridad.
+Evaluación posterior y planificación estratégica de temporada.
+Objetivo: integrar todas las competencias desarrolladas durante el programa.
+Proyecto: presentar y defender tu proyecto deportivo como director técnico.
