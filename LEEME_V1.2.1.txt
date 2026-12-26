@@ -1,0 +1,8 @@
+FOOTBALL TACTICAL ACADEMY — V1.2.1 / Módulo 1 offline
+
+1. En la app actual: Más > Exportar JSON. Guarda el respaldo.
+2. Sustituye index.html y sw.js en la raíz del mismo repositorio de GitHub Pages. Haz commit de ambos. No borres los demás archivos.
+3. Espera a que GitHub Pages muestre el despliegue completado. Abre la PWA con conexión y comprueba que el pie de Inicio diga V1.2.1. Si todavía dice V1.2, cierra y vuelve a abrir la PWA con conexión.
+4. En Estudiar, Módulo 1, abre las unidades 1.2, 1.3 y 1.4. Activa el modo avión y comprueba que puedes abrir la app y navegar antes de viajar. No elimines ni reinstales la PWA.
+
+La lectura y ejercicios nuevos se incluyen en index.html, sin servicios externos. La acreditación de 1.1 conserva la regla previa; las unidades nuevas requieren lectura, práctica y 4/5. No hay bloqueo para leer. Se mantiene la clave fta-v1 y las jugadas anteriores. Las fuentes externas necesitan conexión. Pruebas de interfaz y almacenamiento simulado en Chromium superadas; el entorno bloqueó las pruebas de service worker mediante servidor local. Verifica offline en iPhone.
